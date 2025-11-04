@@ -1,0 +1,50 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Test outputs
+Testing/
+dartConfiguration.tcl
+*.gcda
+*.gcno
+
+# Logs
+*.log
+*.out
+
+# Packages and libraries
+vendor/
+lib/
+bin/
+dist/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+\#*\#
